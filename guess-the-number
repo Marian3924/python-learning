@@ -1,0 +1,15 @@
+## Ghicirea numarului secret
+numar_secret = 12
+numar_introdus = int(input("Ghicheste numarul: "))
+numar_incercari = 1
+
+while numar_introdus != 12:
+    if numar_introdus > 12:
+        print("Numar prea mare")
+    elif numar_introdus < 12:
+        print("Numar prea mic")
+    numar_introdus = int(input("Ghicheste numarul: "))
+    numar_incercari += 1
+
+print(f"Ai ghicit, numar incercari: {numar_incercari}")
+
